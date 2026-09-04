@@ -4,7 +4,7 @@ Loan Default Prediction Model
 Goal: Predict whether a borrower will default (Charged Off) or repay
 (Fully Paid) a loan, using historical Lending Club data.
 
-Author: [Your Name]
+Author: [Samita]
 Dataset: Lending Club loan data (396,030 loans, 2007-2016)
 """
 
